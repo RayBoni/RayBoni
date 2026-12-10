@@ -2,7 +2,7 @@
 
 **`Desenvolvedora Frontend`**
 
-Me chamo Rayssa Boni, tenho 18 anos. Concluí o ensino médio na ETEC porf Carmelina Barbosa, com o curso técnico em jogos digitais. Atualmente, estou cursando engenharia de software na UEM. 
+Me chamo Rayssa Boni, tenho 18 anos. Concluí o ensino médio na ETEC prof Carmelina Barbosa, com o curso técnico em jogos digitais. Atualmente, estou cursando engenharia de software na UEM. 
 <p align="left">
     </a>
 </p>
